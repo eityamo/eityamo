@@ -147,14 +147,15 @@ def todoke():
 
 
 def nafuda():
-    names = ["Ruby", "Rails", "TypeScript", "Next.js", "Node.js", "PHP", "SQL", "Docker", "Linux", "Git", "GitHub", "VS Code"]
+    names = ["Claude Code", "Orca", "n8n", "TypeScript", "Next.js", "Node.js", "Ruby", "Rails", "SQL", "Docker", "Linux"]
     r, b = random.Random(5), ['<rect x="4" y="12" width="832" height="9" rx="3" fill="#7a5230"/><rect x="4" y="12" width="832" height="3" rx="1.500" fill="#a67a4d"/>']
+    step = (840 - 28 - 58) / (len(names) - 1)
     for i, n in enumerate(names):
-        x, wood = 14 + i * 68.5, r.choice(["#e3c08c", "#dcb67f", "#e8c998"])
+        x, wood = round(14 + i * step, 1), r.choice(["#e3c08c", "#dcb67f", "#e8c998"])
         b.append(f'<g class="f" style="transform-origin:{x+29:.1f}px 16px;animation-delay:-{r.random()*6:.1f}s">'
                  f'<path d="M{x+29:.1f} 14V36" stroke="{RED}" stroke-width="2.500"/><rect x="{x}" y="30" width="58" height="150" rx="3" fill="{wood}" stroke="#a67a4d"/>'
                  f'<path d="M{x+12} 31Q{x+9} 100 {x+13} 179M{x+46} 31Q{x+50} 90 {x+45} 179" stroke="#c99e66" fill="none" opacity=".7"/><circle cx="{x+29}" cy="39" r="3" fill="#7a5230"/>'
-                 f'<g transform="translate({x+22.5:.1f} 52) rotate(90)">' + MINCHO.h(n, 0, 0, 20, INK, sp=.6) + "</g></g>")
+                 f'<g transform="translate({x+22.5:.1f} 52) rotate(90)">' + MINCHO.h(n, 0, 0, min(20, 20 * 114 / MINCHO.width(n, 20, .6)), INK, sp=.6) + "</g></g>")
     css = "@keyframes f{0%,to{transform:rotate(-1.1deg)}50%{transform:rotate(1.1deg)}}.f{animation:f 6s ease-in-out infinite}"
     return svg(840, 190, "、".join(names), "".join(b), css)
 

@@ -14,7 +14,7 @@
 
 ### 道具
 
-<img alt="Ruby、Rails、TypeScript、Next.js、Node.js、PHP、SQL、Docker、Linux、Git、GitHub、VS Code" width="100%" src="https://raw.githubusercontent.com/eityamo/eityamo/main/assets/tools.svg">
+<img alt="Claude Code、Orca、n8n、TypeScript、Next.js、Node.js、Ruby、Rails、SQL、Docker、Linux" width="100%" src="https://raw.githubusercontent.com/eityamo/eityamo/main/assets/tools.svg">
 
 ### 草
 
