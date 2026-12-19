@@ -20,20 +20,9 @@
 
 ### GitHub Stats
 
-<a href="https://github.com/eityamo">
-  <img height="137px" src="https://raw.githubusercontent.com/eityamo/eityamo/main/profile-summary-card-output/solarized/0-profile-details.svg" />
-</a>
-
-<a href="https://github.com/eityamo">
-  <img height="137px" src="https://raw.githubusercontent.com/eityamo/eityamo/main/profile-summary-card-output/solarized/1-repos-per-language.svg" />
-  <img height="137px" src="https://raw.githubusercontent.com/eityamo/eityamo/main/profile-summary-card-output/solarized/2-most-commit-language.svg" />
-</a>
-
-<a href="https://github.com/eityamo">
-  <img height="137px" src="https://raw.githubusercontent.com/eityamo/eityamo/main/profile-summary-card-output/solarized/3-stats.svg" />
-  <img height="137px" src="https://raw.githubusercontent.com/eityamo/eityamo/main/profile-summary-card-output/solarized/4-productive-time.svg" />
-</a>
-
-<a href="https://github.com/eityamo">
-  <img src="https://streak-stats.demolab.com/?user=eityamo&theme=solarized-light&hide_border=true" />
-</a>
+<a href="https://github.com/eityamo"><img alt="GitHub プロフィールの概要" height="137px" src="https://raw.githubusercontent.com/eityamo/eityamo/main/profile-summary-card-output/solarized/0-profile-details.svg" /></a>
+<a href="https://github.com/eityamo"><img alt="リポジトリ別の使用言語" height="137px" src="https://raw.githubusercontent.com/eityamo/eityamo/main/profile-summary-card-output/solarized/1-repos-per-language.svg" /></a>
+<a href="https://github.com/eityamo"><img alt="コミット別の使用言語" height="137px" src="https://raw.githubusercontent.com/eityamo/eityamo/main/profile-summary-card-output/solarized/2-most-commit-language.svg" /></a>
+<a href="https://github.com/eityamo"><img alt="GitHub の統計" height="137px" src="https://raw.githubusercontent.com/eityamo/eityamo/main/profile-summary-card-output/solarized/3-stats.svg" /></a>
+<a href="https://github.com/eityamo"><img alt="時間帯別のコミット数" height="137px" src="https://raw.githubusercontent.com/eityamo/eityamo/main/profile-summary-card-output/solarized/4-productive-time.svg" /></a>
+<a href="https://github.com/eityamo"><img alt="連続コントリビューション日数" src="https://streak-stats.demolab.com/?user=eityamo&theme=solarized-light&hide_border=true" /></a>
