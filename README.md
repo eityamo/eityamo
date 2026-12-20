@@ -8,7 +8,9 @@
 ### 作品
 
 <a href="https://hotsnack-gallery.pages.dev/"><img alt="ホットスナック美術館：コンビニのホットスナックをじっくり選べるアプリ" width="49%" src="https://raw.githubusercontent.com/eityamo/eityamo/main/assets/work-hotsnack.svg"></a>
-<a href="https://github.com/eityamo/hankouki"><img alt="反抗期届：反抗期を宣言する届出を PDF にするアプリ" width="49%" src="https://raw.githubusercontent.com/eityamo/eityamo/main/assets/work-hankouki.svg"></a>
+<a href="https://hankouki.pages.dev/"><img alt="反抗期届：反抗期を宣言する届出を PDF にするアプリ" width="49%" src="https://raw.githubusercontent.com/eityamo/eityamo/main/assets/work-hankouki.svg"></a>
+
+公開中：[ホットスナック美術館](https://hotsnack-gallery.pages.dev/)・[反抗期届](https://hankouki.pages.dev/)
 
 ソースコード：[hotsnack-gallery](https://github.com/eityamo/hotsnack-gallery)（TypeScript）・[hankouki](https://github.com/eityamo/hankouki)（Ruby）
 
